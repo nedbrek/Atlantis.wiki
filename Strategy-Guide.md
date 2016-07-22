@@ -5,7 +5,7 @@ The wide variety of games makes it hard to be specific, but this guide will try 
 Your power can grow exponentially early in the game.  Every turn not spent hiring men and raising funds puts you significantly behind the other factions.
 
 ## Picking a starting region
-From the nexus, you will almost certainly have 6 exits (unless there is a multi-hex nexus).  There will one to two hexes of each main terrain type, spread over the world.  Choosing one likely will be the hardest choice you make.
+From the nexus, you will almost certainly have 6 exits (unless there is a multi-hex nexus).  There will be one to two hexes of each main terrain type, spread over the world.  Choosing one likely will be the hardest choice you make.
 
 * plains: highest potential for income (up to 3k / turn), as well as livestock (vital for boot strapping into phase 2 of your empire).  Of course, everyone else knows this, and will likely be aiming for the plains.
 
