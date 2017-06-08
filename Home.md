@@ -8,7 +8,7 @@ This site is intended for both developers and players.
 
 # Hosts
 ## How to get the code and build it
-## How to start a new game
+## How to [start a new game](Starting-a-New-Game)
 ## How to manage player files
 
 # Developers
