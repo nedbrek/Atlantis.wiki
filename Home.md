@@ -3,7 +3,7 @@ Welcome to the Atlantis - True Atlanteans wiki!
 This site is intended for both developers and players.
 
 # Players
-## [Introduction](https://github.com/nedbrek/Atlantis/wiki/Introduction-to-Atlantis) to Atlantis
+## [Introduction](Introduction-to-Atlantis) to Atlantis
 ## Strategy Guide
 
 # Hosts
