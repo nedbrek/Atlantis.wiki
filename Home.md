@@ -4,7 +4,7 @@ This site is intended for both developers and players.
 
 # Players
 ## [Introduction](Introduction-to-Atlantis) to Atlantis
-## Strategy Guide
+## [Strategy Guide](Strategy-Guide)
 
 # Hosts
 ## How to get the code and build it
