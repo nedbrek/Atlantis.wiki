@@ -1,0 +1,17 @@
+There is another Atlantis server running at [atlantis-pbem.com](http://atlantis-pbem.com/) (Referred to as Atlantis: New Origins, or just New Origins). It is largely the same, although there are some importance differences.
+
+# Man-types, hit points, and maintenance
+## Man-types
+The full set of man-types are always in flux. However, there is a significant difference in that New Origins usually runs with "leaders enabled" - which means leaders can be purchased in most every hex.
+
+Miskatonic provides every faction with one faction leader (FLEAD) and two leaders (LEAD). If they die, new ones can be gotten via the `WITHDRAW` command.
+
+## Hit points
+New Origins man-types all have one hit point (they take one point of damage in combat, then die). There is an endurance skill which adds one or two hit points (based on level), but it is usually disabled.
+
+In Miskatonic, most man-types have 2 hit points. Leaders have 5, and faction leaders 10. Smaller man-types (goblins, gnomes, etc) have 1. Larger men (ogres and centaurs) have 3.
+
+## Maintenance
+In New Origins, men cost 10 silver per month, and leaders cost 50.
+
+In Miskatonic, men cost 5 silver per hit point per month (so, 10 for most men) - but leaders and faction leaders cost nothing.
