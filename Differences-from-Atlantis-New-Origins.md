@@ -15,3 +15,9 @@ In Miskatonic, most man-types have 2 hit points. Leaders have 5, and faction lea
 In New Origins, men cost 10 silver per month, and leaders cost 50.
 
 In Miskatonic, men cost 5 silver per hit point per month (so, 10 for most men) - but leaders and faction leaders cost nothing.
+
+# Orders
+Most orders are the same. There are a few differences
+* Join: Because ships and fleets work differently between the two engines, the JOIN command also works a little differently. In Miskatonic, the `JOIN` command will always result in the unit following the target unit. If the target is in a ship, the unit will enter that ship. If not, an army will be created, containing the two units (New Origins does not currently have armies). Currently, Miskatonic does not support the `JOIN NOOVERLOAD` form.
+* Pillage: In Miskatonic, pillaging is disabled while we work on the balance aspects of the game.
+* Teach: In New Origins, only leaders can teach. In Miskatonic, any man type can teach.
