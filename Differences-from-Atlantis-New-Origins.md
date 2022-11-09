@@ -16,6 +16,13 @@ In New Origins, men cost 10 silver per month, and leaders cost 50.
 
 In Miskatonic, men cost 5 silver per hit point per month (so, 10 for most men) - but leaders and faction leaders cost nothing.
 
+# Alignment
+Miskatonic has the concept of faction alignment. A good faction may not recruit man-types marked evil (and vice-versa for evil factions and good man-types). Neutral man-types are available to good and evil factions.
+
+Good and evil factions may not have relations better than UNFRIENDLY.
+
+Units from good and evil factions may not GIVE items to each other.
+
 # Orders
 Most orders are the same. There are a few differences
 * Join: Because ships and fleets work differently between the two engines, the JOIN command also works a little differently. In Miskatonic, the `JOIN` command will always result in the unit following the target unit. If the target is in a ship, the unit will enter that ship. If not, an army will be created, containing the two units (New Origins does not currently have armies). Currently, Miskatonic does not support the `JOIN NOOVERLOAD` form.
