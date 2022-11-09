@@ -1,4 +1,4 @@
-There is another Atlantis server running at [atlantis-pbem.com](http://atlantis-pbem.com/) (Referred to as Atlantis: New Origins, or just New Origins). It is largely the same, although there are some importance differences.
+There is another Atlantis server running at [atlantis-pbem.com](http://atlantis-pbem.com/) (Referred to as Atlantis: New Origins, or just New Origins). It is largely the same, although there are some important differences.
 
 # Man-types, hit points, and maintenance
 ## Man-types
