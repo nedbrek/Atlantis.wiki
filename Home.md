@@ -5,7 +5,7 @@ This site is intended for both developers and players.
 # Players
 ## [Introduction](Introduction-to-Atlantis) to Atlantis
 ## [Strategy Guide](Strategy-Guide)
-## Differences from Atlantis [New Origins](Differences-from-Atlantis:-New-Origins)
+## Differences from Atlantis [New Origins](Differences-from-Atlantis-New-Origins)
 
 # Hosts
 ## How to get the code and build it
