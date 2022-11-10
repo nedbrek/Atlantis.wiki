@@ -43,3 +43,21 @@ But the more common usage is to apportion production continually:
 ```
 That same 30 production will be divided among the three weapon types every turn (assuming sufficient raw materials).
 * Teach: In New Origins, only leaders can teach. In Miskatonic, any man type can teach.
+* Countdown orders: The `@` symbol can be used in front of any order to repeat indefinitely. Miskatonic supports an additional form `@N` (where N is a number). This can be combined in `TEACH` orders with `!NEW` (which replaces the NEW with the new unit's number).
+For example:
+```
+@TURN
+FORM 1
+BUY 10 HUMAN
+@3 STUDY COMB
+END
+@3 TEACH !NEW 1
+ENDTURN
+```
+This will cause the unit to form a new unit of 10 men each turn, and queue teach orders for 3 turns (bringing the new unit up to level 3).
+After two turns the units orders will include (assuming the new units were 1420 and 1421):
+```
+TEACH 1420
+@2 TEACH 1421
+```
+(Currently, only TEACH is supported - it is expected that you will GIVE everything the new unit needs the first turn, and SHARE will cover any training fees)
