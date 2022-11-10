@@ -28,4 +28,18 @@ Most orders are the same. There are a few differences
 * Join: Because ships and fleets work differently between the two engines, the JOIN command also works a little differently. In Miskatonic, the `JOIN` command will always result in the unit following the target unit. If the target is in a ship, the unit will enter that ship. If not, an army will be created, containing the two units (New Origins does not currently have armies). Currently, Miskatonic does not support the `JOIN NOOVERLOAD` form.
 * Pillage: In Miskatonic, pillaging is disabled while we work on the balance aspects of the game.
 * Sail: `SAIL` is an alias for `MOVE`. The captain of a ship (or admiral of a fleet) may issue the `ADVANCE` command to force combat with units blocking entrance into a hex. They may also use `MOVE` commands as normal. Supporting units should still use `SAIL` to indicate they are aiding in providing the necessary man-months of sailing skill to move the ship.
+* Production queue: Units may issue multiple `PRODUCE` orders, these will be kept in a queue. For example:
+```
+PRODUCE BOW LIMIT 100
+PRODUCE SWOR LIMIT 100
+```
+If the unit produces 30 bows that turn, the next turn orders will contain `PRODUCE BOW LIMIT 70` and `PRODUCE SWOR LIMIT 100`.
+
+But the more common usage is to apportion production continually:
+```
+@PRODUCE HAMM LIMIT 10
+@PRODUCE SWOR LIMIT 10
+@PRODUCE BOW LIMIT 10
+```
+That same 30 production will be divided among the three weapon types every turn (assuming sufficient raw materials).
 * Teach: In New Origins, only leaders can teach. In Miskatonic, any man type can teach.
