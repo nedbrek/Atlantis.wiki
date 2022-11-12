@@ -23,6 +23,11 @@ Good and evil factions may not have relations better than UNFRIENDLY.
 
 Units from good and evil factions may not GIVE items to each other.
 
+# Starting out
+The New Origins nexus provides many options for getting out. In Miskatonic, the only way out is `GATE`. There are two options:
+* `CAST GATE RANDOM` (don't forget to include your leader unit(s) - `CAST GATE RANDOM UNITS 1234 NEW 1`, assuming your leader unit is 1234 and you split out one of your leaders into a new unit). The hex will have a gate, so you will be able to `CAST GATE RANDOM` again if it is not to your liking.
+* `DECLARE ALIGNMENT GOOD` (or EVIL) and `CAST GATE ALIGNMENT` - this will take you to a hex with a race matching your declared alignment. There probably won't be a gate, so you will be stuck in that area. (Remember to append `UNIT` to bring your leaders!)
+
 # Orders
 Most orders are the same. There are a few differences
 * Join: Because ships and fleets work differently between the two engines, the JOIN command also works a little differently. In Miskatonic, the `JOIN` command will always result in the unit following the target unit. If the target is in a ship, the unit will enter that ship. If not, an army will be created, containing the two units (New Origins does not currently have armies). Currently, Miskatonic does not support the `JOIN NOOVERLOAD` form.
