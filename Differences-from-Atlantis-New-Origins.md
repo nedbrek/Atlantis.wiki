@@ -67,7 +67,10 @@ TEACH 1420
 ```
 (Currently, only TEACH is supported - it is expected that you will GIVE everything the new unit needs the first turn, and SHARE will cover any training fees)
 
-# Tactics
+# Tactics Skill
 Both Miskatonic and New Origins Atlantis are set for alternate tactics advantage (no free turn). In New Origins, the force with higher skill gets a bonus to your troops' combat skill equal to your tactics advantage (higher skill - lower skill). This bonus is said to last one turn according to the documentation, although I thought you got smaller bonuses each turn after the first...
 
 In Miskatonic, the bonus is limited to half the starting skill of each soldier (rounded down). Recruits with COMBAT 1 get no bonus. But the bonus lasts the whole battle.
+
+# No cities
+We definitely want to have cities, but as implemented, they just allow the most powerful players to rapidly get more powerful. As soon as we can find a solution that doesn't cause power run-away, we'll put it in.
