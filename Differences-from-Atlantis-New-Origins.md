@@ -47,6 +47,7 @@ But the more common usage is to apportion production continually:
 @PRODUCE BOW LIMIT 10
 ```
 That same 30 production will be divided among the three weapon types every turn (assuming sufficient raw materials).
+* Tax: Men with RIDI and a mount cannot tax. They need COMB or a weapon.
 * Teach: In New Origins, only leaders can teach. In Miskatonic, any man type can teach.
 * Countdown orders: The `@` symbol can be used in front of any order to repeat indefinitely. Miskatonic supports an additional form `@N` (where N is a number). This can be combined in `TEACH` orders with `!NEW` (which replaces the NEW with the new unit's number).
 For example:
